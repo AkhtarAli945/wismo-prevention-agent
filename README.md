@@ -2,7 +2,7 @@
 
 A full-stack MERN application where an AI agent proactively monitors e-commerce order statuses and messages customers about delays **before** they ask "Where is my order?" (WISMO).
 
-Built as a portfolio project inspired by [Keeyu](https://www.keeyu.com), a Sydney-based startup building an AI Agent for proactive e-commerce operations — this project replicates the core loop of their product at a smaller scale: detect risk → resolve automatically where possible → escalate to a human with full context where not.
+This project explores a pattern used by modern proactive e-commerce operations platforms: detect risk → resolve automatically where possible → escalate to a human with full context where not. It's a working, end-to-end implementation of that loop, built as a portfolio project to demonstrate agentic AI system design.
 
 ## Why this project exists
 
@@ -27,7 +27,6 @@ Most customer service tooling is reactive: a customer has to notice a problem an
                       │  └────────────┘  │
                       └──────────────────┘
 ```
-
 **The monitoring loop:**
 1. A cron job scans all non-delivered orders on a schedule.
 2. Each order is scored for WISMO risk (`none` / `low` / `medium` / `high`) based on: time since last status update, how expected delivery date compares to today, and carrier exception keywords.
