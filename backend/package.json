@@ -1,0 +1,25 @@
+{
+  "name": "wismo-prevention-agent-backend",
+  "version": "1.0.0",
+  "description": "Backend for WISMO Prevention Agent - proactive e-commerce order monitoring AI agent",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node utils/seed.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "socket.io": "^4.7.5",
+    "node-cron": "^3.0.3",
+    "axios": "^1.7.2",
+    "@faker-js/faker": "^8.4.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
